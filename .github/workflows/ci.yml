@@ -18,5 +18,7 @@ jobs:
         run: |
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install -r requirements.txt pytest ruff
+      - name: Agent instructions stay lean
+        run: test "$(wc -l < AGENTS.md)" -le 60 && test "$(readlink CLAUDE.md)" = AGENTS.md
       - run: ruff check .
       - run: pytest -q
