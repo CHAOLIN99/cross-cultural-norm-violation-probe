@@ -56,3 +56,7 @@ Runs on CPU or Apple Silicon (MPS).
 | `results.json` | Test metrics for the latest run |
 | `best_probe.pt` | Trained probe weights |
 | `confusion_matrix.png`, `training_curves.png` | Plots from the latest run |
+
+## License
+
+Code (`train.py`): [MIT](LICENSE). The scenario CSVs build on the dataset from Weng et al. (UMAP '25) and are not covered by the MIT license; their use follows that dataset's terms.
