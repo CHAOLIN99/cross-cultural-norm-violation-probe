@@ -8,3 +8,8 @@ updates:
     groups:
       pip-root:
         patterns: ["*"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
